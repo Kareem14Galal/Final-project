@@ -4,10 +4,10 @@ from time import sleep
 import threading
 import random
 
-# Define GPIO pins
-SERVO_FOOD_PIN = 17  # Servo for food dispenser
-SERVO_DOOR_PIN = 18  # Servo for door
-IR_PIN = 27          # IR sensor pin
+
+SERVO_FOOD_PIN = 17  
+SERVO_DOOR_PIN = 18 
+IR_PIN = 27          
 
 # Setup servos and IR sensor using gpiozero
 servo_food = Servo(SERVO_FOOD_PIN)
